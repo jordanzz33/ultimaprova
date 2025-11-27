@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Reservas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Sistema de Reservas de Salas</h1>
+</header>
+
+<main>
+
+    <section>
+        <h2>Salas</h2>
+        <div id="lista-salas" class="lista"></div>
+
+        <h3>Adicionar Sala</h3>
+        <form id="form-sala" class="form">
+            <input type="text" id="sala_nome" placeholder="Nome da sala" required>
+            <input type="number" id="sala_cap" placeholder="Capacidade" min="1" required>
+            <button type="submit">Adicionar Sala</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>Alunos</h2>
+        <div id="lista-alunos" class="lista"></div>
+
+        <h3>Adicionar Aluno</h3>
+        <form id="form-aluno" class="form">
+            <input type="text" id="aluno_nome" placeholder="Nome do aluno" required>
+            <input type="text" id="aluno_turma" placeholder="Turma" required>
+            <button type="submit">Adicionar Aluno</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>Reservas</h2>
+        <div id="lista-reservas" class="lista"></div>
+
+        <h3>Adicionar Reserva</h3>
+        <form id="form-reserva" class="form">
+            <input type="number" id="res_id_aluno" placeholder="ID do Aluno" required>
+            <input type="number" id="res_id_sala" placeholder="ID da Sala" required>
+            <input type="date" id="res_data" required>
+            <input type="time" id="res_hora" required>
+            <button type="submit">Adicionar Reserva</button>
+        </form>
+    </section>
+
+</main>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

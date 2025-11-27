@@ -1,0 +1,532 @@
+type: collection.insomnia.rest/5.0
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1755785855660
+  modified: 1755785855660
+  description: ""
+collection:
+  - name: Biblioteca
+    meta:
+      id: fld_412dab3af4d14dfe80576655ab1be58c
+      created: 1755785953905
+      modified: 1755785953905
+      sortKey: -1755785953905
+      description: ""
+    children:
+      - name: "Usuarios "
+        meta:
+          id: fld_93cb8871ba414729aa784e61bbc15761
+          created: 1755785998453
+          modified: 1755785998453
+          sortKey: -1755785998453
+          description: ""
+      - name: Livros
+        meta:
+          id: fld_1ccfaa1a304141b2b0cb026e29a02538
+          created: 1756398867021
+          modified: 1756398867021
+          sortKey: -1756398867021
+          description: ""
+  - name: DER-3
+    meta:
+      id: fld_82f8c5e3bfde477d9061cb83da77bd90
+      created: 1756994102971
+      modified: 1756994102971
+      sortKey: -1756994102971
+      description: ""
+    children:
+      - name: musicas
+        meta:
+          id: fld_717fd83b8e6549fda47316c65ae9ad03
+          created: 1756994248263
+          modified: 1756994248263
+          sortKey: -1756994248263
+          description: ""
+      - name: playlist
+        meta:
+          id: fld_b10bbc4e39f4420fa061b71350d2da16
+          created: 1756994257679
+          modified: 1756994257679
+          sortKey: -1756994257679
+          description: ""
+      - name: playlist_music
+        meta:
+          id: fld_62ab28ce462946aa9aaac6a6d1af9cce
+          created: 1756994279071
+          modified: 1756994279071
+          sortKey: -1756994279071
+          description: ""
+      - name: usuarios
+        meta:
+          id: fld_c6de068ca8c84d3481f1faf753cb7874
+          created: 1756994296662
+          modified: 1756994296662
+          sortKey: -1756994296662
+          description: ""
+  - name: prova
+    meta:
+      id: fld_8fae900ab4db47fb90f045e666ef4a7f
+      created: 1758204524336
+      modified: 1758204524336
+      sortKey: -1758204524337
+      description: ""
+    children:
+      - name: Cliente
+        meta:
+          id: fld_2874f33b9d7146058c4869dfce5eda60
+          created: 1758204629344
+          modified: 1758204629344
+          sortKey: -1758204629344
+          description: ""
+  - name: Locadora
+    meta:
+      id: fld_6ede02a8b5f349a7bb0e1787f1a29708
+      created: 1758807867196
+      modified: 1758807873526
+      sortKey: -1758506195766.5
+      description: ""
+    children:
+      - name: Locações
+        meta:
+          id: fld_1fa06e3d0c024f57b33e618caa26be16
+          created: 1759759099403
+          modified: 1759759362928
+          sortKey: -1759759099403
+          description: ""
+  - name: Loja de roupa JG
+    meta:
+      id: fld_ffe6bfdd36b44688b6c2e7b1210ef998
+      created: 1760030308824
+      modified: 1760030308824
+      sortKey: -1760030308824
+      description: ""
+  - name: Modelo JWT
+    meta:
+      id: fld_cce574d11d7648199203eb87923e26dd
+      created: 1761237517778
+      modified: 1761237517778
+      sortKey: -1761237517778
+      description: ""
+    children:
+      - name: User
+        meta:
+          id: fld_90cf1957fa6f4997a01912f2682eece2
+          created: 1761237536295
+          modified: 1761237536295
+          sortKey: -1761237536295
+          description: ""
+      - name: Users
+        meta:
+          id: fld_81fbb12091474928bdb9f4f849968b73
+          created: 1761237554766
+          modified: 1761237554766
+          sortKey: -1761237554766
+          description: ""
+      - name: Posts
+        meta:
+          id: fld_91a276a13fc94200bc5e140d878d6f51
+          created: 1761237566902
+          modified: 1761237566902
+          sortKey: -1761237566902
+          description: ""
+  - name: "sala "
+    meta:
+      id: fld_99b26a9f55734ef48b53e32d0f33a6e0
+      created: 1764262790745
+      modified: 1764262790745
+      sortKey: -1764262790745
+      description: ""
+    children:
+      - name: aluno
+        meta:
+          id: fld_e0a241d9b98644849e3a0d9bce94e3ea
+          created: 1764262823675
+          modified: 1764263164365
+          sortKey: -1764262823675
+          description: ""
+        children:
+          - url: http://localhost:3000/aluno/cadastrar
+            name: Cadastrar aluno
+            meta:
+              id: req_4ad5ffaee8e54b6f97ef94839210320d
+              created: 1764262902178
+              modified: 1764265262978
+              isPrivate: false
+              description: ""
+              sortKey: -1764262902178
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                "nome":"Murilo Jordan",
+                	"turma":"2A"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.4.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/aluno/listar
+            name: Listar aluno
+            meta:
+              id: req_d63ff23138d842b79ce56618f57f7022
+              created: 1764263077834
+              modified: 1764265295149
+              isPrivate: false
+              description: ""
+              sortKey: -1764263077834
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.4.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/aluno/delete/4
+            name: Excluir aluno
+            meta:
+              id: req_bd41a74cd63146559cc8285eba9a4911
+              created: 1764263158286
+              modified: 1764265322930
+              isPrivate: false
+              description: ""
+              sortKey: -1764263158286
+            method: DELETE
+            headers:
+              - name: User-Agent
+                value: insomnia/11.4.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/aluno/atualizar/4
+            name: Atualizar aluno
+            meta:
+              id: req_990b149cc1dd432c853446eb6aa23016
+              created: 1764263217853
+              modified: 1764269109533
+              isPrivate: false
+              description: ""
+              sortKey: -1764263217853
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"id_aluno": 4,
+                "nome":"Murilo Jordan",
+                	"turma":"2A"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.4.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/totalporaluno
+            name: Total por aluno
+            meta:
+              id: req_ff29345ba92a47a1ba867d00035f82b1
+              created: 1764263261035
+              modified: 1764271317189
+              isPrivate: false
+              description: ""
+              sortKey: -1764263261035
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.4.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: reservas
+        meta:
+          id: fld_dec37d519d3a43418b5f091e9304aac6
+          created: 1764262856695
+          modified: 1764262856695
+          sortKey: -1764262856695
+          description: ""
+        children:
+          - url: http://localhost:3000/reserva/atualizar/4
+            name: Atualizar reservas
+            meta:
+              id: req_770f0a6170b94373b93d4dbb7c2a2f97
+              created: 1764263304466
+              modified: 1764270320563
+              isPrivate: false
+              description: ""
+              sortKey: -1764263304466
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"id_reserva": 4,
+                		"id_aluno": 3,
+                		"id_sala": 2,
+                		"data_reserva": "2025-01-26T03:00:00.000Z",
+                		"hora": "08:35:00"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.4.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/reserva/delete/7
+            name: Excluir reservas
+            meta:
+              id: req_d3d9887a33dc491da4ef6d79778c2378
+              created: 1764263307724
+              modified: 1764270236267
+              isPrivate: false
+              description: ""
+              sortKey: -1764263307724
+            method: DELETE
+            headers:
+              - name: User-Agent
+                value: insomnia/11.4.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/reserva/cadastrar
+            name: Cadastrar reservas
+            meta:
+              id: req_48eccf6b6f904e4dab89775f33bbbfcd
+              created: 1764263310187
+              modified: 1764270227651
+              isPrivate: false
+              description: ""
+              sortKey: -1764263310187
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                "id_sala":"2",
+                	"id_aluno":"1",
+                	"horario":"12:22",
+                	"data_reserva":"2025-12-17"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.4.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/reserva/listar
+            name: Listar reservas
+            meta:
+              id: req_46a0ba80e462444095e4acb0ef93b9eb
+              created: 1764263435427
+              modified: 1764264054978
+              isPrivate: false
+              description: ""
+              sortKey: -1764263435427
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.4.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: salas
+        meta:
+          id: fld_cef1b2a1fa7c43d3ac6193ec757f4902
+          created: 1764262882694
+          modified: 1764262882694
+          sortKey: -1764262882694
+          description: ""
+        children:
+          - url: http://localhost:3000/totalporsala
+            name: Total por sala
+            meta:
+              id: req_a4d01d86f8034ff18ada43eda451c4f5
+              created: 1764263406804
+              modified: 1764270727974
+              isPrivate: false
+              description: ""
+              sortKey: -1764263406804
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.4.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/sala/atualizar/1
+            name: Atualizar sala
+            meta:
+              id: req_9fa81cf741f94f848815d7a8655b7899
+              created: 1764263423117
+              modified: 1764270197358
+              isPrivate: false
+              description: ""
+              sortKey: -1764263423117
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                		"id_sala": 1,
+                		"nome": "Sala 1 - Estudos",
+                		"capacidade": 5
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.4.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/sala/delete/4
+            name: Excluir sala
+            meta:
+              id: req_cea65466f05d42b98e663221c9ec69ea
+              created: 1764263466920
+              modified: 1764270080944
+              isPrivate: false
+              description: ""
+              sortKey: -1764263466920
+            method: DELETE
+            headers:
+              - name: User-Agent
+                value: insomnia/11.4.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/sala/cadastrar
+            name: Cadastrar sala
+            meta:
+              id: req_45806efd9c65441598f01b4a9b4a6ca1
+              created: 1764263471094
+              modified: 1764270098400
+              isPrivate: false
+              description: ""
+              sortKey: -1764263471094
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                "nome":"sala de cozinha",
+                	"capacidade":"20"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.4.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/sala/listar
+            name: Listar sala
+            meta:
+              id: req_0c3c9086362b4ad9a4122b09b635f2c0
+              created: 1764263474012
+              modified: 1764263636432
+              isPrivate: false
+              description: ""
+              sortKey: -1764263474012
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.4.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1755785934909
+    modified: 1755785934909
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1755785934752
+    modified: 1755785934752
+    isPrivate: false
